@@ -758,3 +758,31 @@ Real-world deployment would require verified data, appropriate validation, priva
 
 This project is intended for academic learning, experimentation, and demonstration purposes.
 
+## 📸 Application Screenshots
+
+### 1. Main Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 2. Disease Trend Analysis
+![Disease Trends](screenshots/disease_trends.png)
+
+### 3. Disease Forecasting
+![Disease Forecasting](screenshots/disease_forecasting.png)
+
+### 4. Anomaly Detection
+![Anomaly Detection](screenshots/anomaly_detection.png)
+
+### 5. Geographical Risk Map
+![Geographical Risk Map](screenshots/Geo_risk_map.png)
+
+### 6. Seasonal Disease Analysis
+![Seasonal Analysis](screenshots/seasonal_analysis.png)
+
+### 7. Weather Analysis
+![Weather Analysis](screenshots/weather_analysis.png)
+
+### 8. AI-Assisted Insights
+![AI Insights](screenshots/ai_insights.png)
+
+### 9. AI Analytical Reports
+![AI Reports](screenshots/ai_reports.png)
