@@ -1,5 +1,20 @@
 \# AI-Assisted AYUSH Disease Trend Detection \& Public Health Risk Forecasting
 
+## 🚀 Live Demo
+
+**[Launch AYUSH AI Application](https://ayush-ai-disease-forecasting-aubdpctqsefvulbcv7h8ge.streamlit.app/)**
+
+Explore the interactive application featuring:
+- Disease Trend Analysis
+- Machine Learning Risk Prediction
+- Six-Month Disease Forecasting
+- Anomaly Detection
+- Geographical Risk Visualization
+- Seasonal and Weather Analysis
+- AI-Assisted Insights
+- Automated PDF Reports
+
+> **Disclaimer:** This application uses synthetic demonstration data. Results are not real-world health predictions.
 
 
 \### An Intelligent Disease Monitoring and Predictive Analytics Dashboard Using Machine Learning
