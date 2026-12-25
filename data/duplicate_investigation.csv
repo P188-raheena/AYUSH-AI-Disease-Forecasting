@@ -1,0 +1,31 @@
+Unnamed: 0,week_of_outbreak,state_ut,district,Disease,Cases,Deaths,day,mon,year,Latitude,Longitude,preci,LAI,Temp,date,is_exact_duplicate,is_repeated_observation
+8283,28th week,Telangana,Adilabad,Acute Diarrhoeal Disease,30,,16,7,2010,19.5,78.5,0.1208336402,7.0,300.42,2010-07-16,False,True
+8309,29th week,Telangana,Adilabad,Acute Diarrhoeal Disease,30,,16,7,2010,19.5,78.5,0.1208336402,7.0,300.42,2010-07-16,False,True
+3106,27th week,Telangana,Khammam,Acute Diarrhoeal Disease,7,1.0,10,7,2016,17.5,80.333333,0.5223220101,,,2016-07-10,False,True
+3507,37th week,Telangana,Khammam,Acute Diarrhoeal Disease,7,1.0,10,7,2016,17.5,80.333333,0.5223220101,,,2016-07-10,False,True
+3509,37th week,Telangana,Khammam,Dengue,34,,1,9,2016,17.5,80.333333,0.7828204463,9.0,302.18,2016-09-01,False,True
+3538,38th week,Telangana,Khammam,Dengue,16,,1,9,2016,17.5,80.333333,0.7828204463,9.0,302.18,2016-09-01,False,True
+6812,36th week,Telangana,Mahabubnagar,Dengue,23,,5,9,2012,16.69656855,77.95911462,1.123244831,,304.18,2012-09-05,False,True
+6813,36th week,Telangana,Mahabubnagar,Dengue,31,,5,9,2012,16.69656855,77.95911462,1.123244831,,304.18,2012-09-05,False,True
+6828,37th week,Telangana,Mahabubnagar,Dengue,39,,11,9,2012,16.69656855,77.95911462,0.1498990849,7.0,,2012-09-11,False,True
+6829,37th week,Telangana,Mahabubnagar,Dengue,29,,11,9,2012,16.69656855,77.95911462,0.1498990849,7.0,,2012-09-11,False,True
+7170,16th week,Telangana,Mahbubnagar,Acute Diarrhoeal Disease,45,0.0,22,4,2011,16.7434538,77.9923191,0.03769683834,,314.94,2011-04-22,False,True
+7205,17th week,Telangana,Mahbubnagar,Acute Diarrhoeal Disease,51,0.0,22,4,2011,16.7434538,77.9923191,0.03769683834,,314.94,2011-04-22,False,True
+8333,31st week,Telangana,Medak,Acute Diarrhoeal Disease,31,,28,7,2010,17.9375095,78.21174499,0.8967460869,,,2010-07-28,False,True
+8395,33rd week,Telangana,Medak,Acute Diarrhoeal Disease,31,,28,7,2010,17.9375095,78.21174499,0.8967460869,,,2010-07-28,False,True
+6528,25th week,Telangana,Medak,Acute Diarrhoeal Disease,14,,20,6,2011,17.9375095,78.21174499,0.1089427438,5.0,308.4133334,2011-06-20,False,True
+7344,25th week,Telangana,Medak,Acute Diarrhoeal Disease,14,0.0,20,6,2011,17.9375095,78.21174499,0.1089427438,5.0,308.4133334,2011-06-20,False,True
+3552,39th week,Telangana,Medak,Acute Diarrhoeal Disease,30,1.0,26,9,2016,17.9375095,78.21174499,1.764137032,6.0,,2016-09-26,False,True
+3724,48th week,Telangana,Medak,Acute Diarrhoeal Disease,30,1.0,26,9,2016,17.9375095,78.21174499,1.764137032,6.0,,2016-09-26,False,True
+3553,39th week,Telangana,Medak,Acute Diarrhoeal Disease,12,,1,10,2016,17.9375095,78.21174499,0.4771224692,13.0,300.54,2016-10-01,False,True
+3725,48th week,Telangana,Medak,Acute Diarrhoeal Disease,27,,1,10,2016,17.9375095,78.21174499,0.4771224692,13.0,300.54,2016-10-01,False,True
+5802,34th week,Telangana,Medak,Cholera,93,3.0,16,8,2013,17.9375095,78.21174499,0.3012551828,5.0,,2013-08-16,False,True
+5866,35th week,Telangana,Medak,Cholera,201,3.0,16,8,2013,17.9375095,78.21174499,0.3012551828,5.0,,2013-08-16,False,True
+3241,30th week,Telangana,Medak,Cholera,202,1.0,27,7,2016,17.9375095,78.21174499,0.4383765199,,307.62,2016-07-27,False,True
+3542,38th week,Telangana,Medak,Cholera,250,1.0,27,7,2016,17.9375095,78.21174499,0.4383765199,,307.62,2016-07-27,False,True
+3532,38th week,Telangana,Medak,Cholera,44,,19,9,2016,17.9375095,78.21174499,1.401271745,9.0,299.14,2016-09-19,False,True
+3703,46th week,Telangana,Medak,Cholera,59,,19,9,2016,17.9375095,78.21174499,1.401271745,9.0,299.14,2016-09-19,False,True
+5721,31st week,Telangana,RangaReddy,Acute Diarrhoeal Disease,91,1.0,2,8,2013,17.1333954,78.39709787,1.10395918,9.0,,2013-08-02,False,True
+5722,31st week,Telangana,RangaReddy,Acute Diarrhoeal Disease,56,,2,8,2013,17.1333954,78.39709787,1.10395918,9.0,,2013-08-02,False,True
+8254,27th week,Telangana,Warangal,Acute Diarrhoeal Disease,10,,30,6,2010,17.9820644,79.5970954,0.2134803996,5.0,307.1333334,2010-06-30,False,True
+8279,28th week,Telangana,Warangal,Acute Diarrhoeal Disease,10,,30,6,2010,17.9820644,79.5970954,0.2134803996,5.0,307.1333334,2010-06-30,False,True

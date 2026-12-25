@@ -1,0 +1,42 @@
+district,Disease,Total_Reported_Cases,Number_of_Reports
+Adilabad,Acute Diarrhoeal Disease,585,18
+Hyderabad,Acute Diarrhoeal Disease,418,4
+Jogulamba Gadwal,Chikungunya,56,1
+Kamareddy,Acute Diarrhoeal Disease,235,3
+Karimnagar,Acute Diarrhoeal Disease,72,3
+Karimnagar,Chikungunya,48,2
+Karimnagar,Dengue,6,1
+Khammam,Acute Diarrhoeal Disease,317,10
+Khammam,Chikungunya,40,1
+Khammam,Dengue,652,10
+Mahabubabad,Acute Gastroenteritis,53,2
+Mahabubnagar,Acute Diarrhoeal Disease,503,17
+Mahabubnagar,Chikungunya,578,19
+Mahabubnagar,Cholera,265,3
+Mahabubnagar,Dengue,569,16
+Mahabubnagar,Dengue And Chikungunya,120,3
+Medak,Acute Diarrhoeal Disease,791,26
+Medak,Chikungunya,34,2
+Medak,Cholera,892,7
+Medak,Dengue,13,1
+Medchal,Acute Diarrhoeal Disease,13,1
+Nalgonda,Acute Diarrhoeal Disease,143,5
+Nalgonda,Chikungunya,31,1
+Nalgonda,Dengue,214,7
+Nalgonda,Malaria,49,2
+Nizamabad,Acute Diarrhoeal Disease,883,14
+Nizamabad,Chikungunya,45,1
+Nizamabad,Dengue,608,2
+Rajanna Sircilla,Acute Diarrhoeal Disease,29,1
+Rajanna Sircilla,Dengue,135,1
+Rangareddy,Acute Diarrhoeal Disease,416,4
+Sangareddy,Acute Diarrhoeal Disease,64,3
+Sangareddy,Dengue,176,4
+Sangareddy,Dengue And Chikungunya,34,1
+Suryapet,Dengue,14,1
+Wanaparthy,Dengue,92,2
+Warangal,Acute Diarrhoeal Disease,452,13
+Warangal,Acute Gastroenteritis,22,1
+Warangal,Dengue,51,2
+Warangal,Malaria,24,1
+Warangal Urban,Acute Diarrhoeal Disease,99,2
